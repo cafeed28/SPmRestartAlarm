@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "spmrestartalarm",
+	"version": "${version}",
+	"name": "SPmRestartAlarm",
+	"description": "Оповещение за 5 минут до перезапуска СПм",
+	"authors": ["cafeed28"],
+	"contact": {
+		"sources": "https://github.com/cafeed28/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/spmrestartalarm/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.cafeed28.spmrestartalarm.SPmRestartAlarm"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
