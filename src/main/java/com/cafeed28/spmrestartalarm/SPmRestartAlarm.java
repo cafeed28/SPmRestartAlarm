@@ -34,7 +34,7 @@ public class SPmRestartAlarm implements ModInitializer {
     public void onInitialize() {
         mAlarm = new Alarm();
 
-        if (false) {
+        if (false) { // todo make some build flag to toggle this
             ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> {
                 dispatcher.register(literal("korneplod").executes(context -> {
                     LOGGER.info("playing alarm due to /korneplod");
